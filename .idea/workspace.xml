@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Kilka wersji pliku run- wersja 6- poprawki w kodzie przy pomocy AI. Wczytanie pliku, zmiana rozszerzenia z xpt na csv, próba dodania rozwinięcia i objaśnienia tytułów kolumn.">
-      <change afterPath="$PROJECT_DIR$/docs/main.ipynb" afterDir="false" />
+    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/docs/main.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -95,7 +95,31 @@
       <option name="project" value="LOCAL" />
       <updated>1797862095204</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn">
+      <option name="closed" value="true" />
+      <created>1797874421934</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797874421934</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn">
+      <option name="closed" value="true" />
+      <created>1797874456787</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1797874456787</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn">
+      <option name="closed" value="true" />
+      <created>1797874468188</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797874468188</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -103,14 +127,15 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Kilka wersji pliku run- wersja 6- poprawki w kodzie przy pomocy AI. Wczytanie pliku, zmiana rozszerzenia z xpt na csv, próba dodania rozwinięcia i objaśnienia tytułów kolumn." />
-    <option name="LAST_COMMIT_MESSAGE" value="Kilka wersji pliku run- wersja 6- poprawki w kodzie przy pomocy AI. Wczytanie pliku, zmiana rozszerzenia z xpt na csv, próba dodania rozwinięcia i objaśnienia tytułów kolumn." />
+    <MESSAGE value="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn" />
+    <option name="LAST_COMMIT_MESSAGE" value="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
           <url>file://$PROJECT_DIR$/docs/main.ipynb</url>
-          <line>24</line>
+          <line>69</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
