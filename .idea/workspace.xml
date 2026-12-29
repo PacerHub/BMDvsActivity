@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn">
+    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/docs/main.ipynb" afterDir="false" />
     </list>
@@ -23,18 +23,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "PacerHub"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;PacerHub&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/PacerHub/BMDvsActivity",
-    "accountId": "e99d57f5-37e9-4c7a-8f24-5e6a20948f46"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/PacerHub/BMDvsActivity&quot;,
+    &quot;accountId&quot;: &quot;e99d57f5-37e9-4c7a-8f24-5e6a20948f46&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
   &quot;fromUser&quot;: false
@@ -60,7 +60,8 @@
     "git-widget-placeholder": "master",
     "last_opened_file_path": "C:/Users/ACER/PycharmProjects/BMDvsActivity/docs",
     "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": ""
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -119,7 +120,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797874468188</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN">
+      <option name="closed" value="true" />
+      <created>1797876313006</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1797876313006</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -128,14 +137,15 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Kilka wersji pliku run- wersja 6- poprawki w kodzie przy pomocy AI. Wczytanie pliku, zmiana rozszerzenia z xpt na csv, próba dodania rozwinięcia i objaśnienia tytułów kolumn." />
     <MESSAGE value="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn" />
-    <option name="LAST_COMMIT_MESSAGE" value="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn" />
+    <MESSAGE value="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN" />
+    <option name="LAST_COMMIT_MESSAGE" value="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
           <url>file://$PROJECT_DIR$/docs/main.ipynb</url>
-          <line>69</line>
+          <line>74</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
