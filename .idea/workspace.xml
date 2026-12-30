@@ -4,15 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu.">
+    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Poprawki w sekcji BMD, filtrowanie danych- ograniczenie do ważnych skanów, dodanie kolumn SEQN i DXAEXSTS">
+      <change afterPath="$PROJECT_DIR$/docs/files.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/DXX_H.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/DXX_H.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/PAQ_H.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/PAQ_H.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/PAXDAY_H.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/PAXDAY_H.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/dane_analityczne.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/dane_analityczne.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/docs/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/docs/main.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/run.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/run2.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/run3.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/run4.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/run5.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/run6.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/slownik_zmiennych.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/slownik_zmiennych.csv" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,6 +52,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.files.executor": "Run",
     "Python.run.executor": "Run",
     "Python.run2.executor": "Run",
     "Python.run3.executor": "Run",
@@ -158,7 +158,39 @@
       <option name="project" value="LOCAL" />
       <updated>1798637043581</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Usunięcie poprzednio utworzonych plików run. W pliku main.ipynb wczytanie pliku PAQ_H.csv oraz odpowiednich kolumn z odp. z kwestionariusza, obliczenie ile jest wierszy z odpowiedziami: odmowy, odpowiedzi „nie wiem” i pominięte pytania. Zmiana nazw kolumn">
+      <option name="closed" value="true" />
+      <created>1798638263108</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1798638263108</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Dodanie 3 wykresów do danych z activity questionnare oraz markdownu z definicją MET">
+      <option name="closed" value="true" />
+      <created>1798638623200</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1798638623200</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Tworzenie komórek do tabeli z połączonymi danymi">
+      <option name="closed" value="true" />
+      <created>1798639568142</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1798639568142</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Poprawki w sekcji BMD, filtrowanie danych- ograniczenie do ważnych skanów, dodanie kolumn SEQN i DXAEXSTS">
+      <option name="closed" value="true" />
+      <created>1798640886805</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1798640886805</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -171,14 +203,18 @@
     <MESSAGE value="Utowrzenie markdownów z definicją MIMS i wstępna analiza activity" />
     <MESSAGE value="Utowrzenie markdownów z definicją MIMS i wstępna analiza activity (PAXDAY_H.csv)" />
     <MESSAGE value="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu." />
-    <option name="LAST_COMMIT_MESSAGE" value="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu." />
+    <MESSAGE value="Usunięcie poprzednio utworzonych plików run. W pliku main.ipynb wczytanie pliku PAQ_H.csv oraz odpowiednich kolumn z odp. z kwestionariusza, obliczenie ile jest wierszy z odpowiedziami: odmowy, odpowiedzi „nie wiem” i pominięte pytania. Zmiana nazw kolumn" />
+    <MESSAGE value="Dodanie 3 wykresów do danych z activity questionnare oraz markdownu z definicją MET" />
+    <MESSAGE value="Tworzenie komórek do tabeli z połączonymi danymi" />
+    <MESSAGE value="Poprawki w sekcji BMD, filtrowanie danych- ograniczenie do ważnych skanów, dodanie kolumn SEQN i DXAEXSTS" />
+    <option name="LAST_COMMIT_MESSAGE" value="Poprawki w sekcji BMD, filtrowanie danych- ograniczenie do ważnych skanów, dodanie kolumn SEQN i DXAEXSTS" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="jupyter-line">
           <url>file://$PROJECT_DIR$/docs/main.ipynb</url>
-          <line>74</line>
+          <line>86</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
