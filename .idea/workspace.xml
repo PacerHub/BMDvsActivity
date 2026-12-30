@@ -4,9 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="7931df2d-21e9-43fd-846f-5539c1fae847" name="Changes" comment="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu.">
       <change beforePath="$PROJECT_DIR$/docs/main.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/docs/main.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/run.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/run2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/run3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/run4.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/run5.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/run6.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/slownik_zmiennych.csv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/slownik_zmiennych.csv" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -128,7 +134,31 @@
       <option name="project" value="LOCAL" />
       <updated>1797876313006</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Utowrzenie markdownów z definicją MIMS i wstępna analiza activity">
+      <option name="closed" value="true" />
+      <created>1798575547641</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1798575547641</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Utowrzenie markdownów z definicją MIMS i wstępna analiza activity (PAXDAY_H.csv)">
+      <option name="closed" value="true" />
+      <created>1798575579263</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1798575579263</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu.">
+      <option name="closed" value="true" />
+      <created>1798637043581</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1798637043581</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -138,7 +168,10 @@
     <MESSAGE value="Kilka wersji pliku run- wersja 6- poprawki w kodzie przy pomocy AI. Wczytanie pliku, zmiana rozszerzenia z xpt na csv, próba dodania rozwinięcia i objaśnienia tytułów kolumn." />
     <MESSAGE value="Utowrzenie pliku main.ipynb i wstępna analiza danych z tabel, wybór i zmiana nazw kolumn" />
     <MESSAGE value="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN" />
-    <option name="LAST_COMMIT_MESSAGE" value="Utowrzenie markdownów i usunięcie wierszy z rekordami NaN" />
+    <MESSAGE value="Utowrzenie markdownów z definicją MIMS i wstępna analiza activity" />
+    <MESSAGE value="Utowrzenie markdownów z definicją MIMS i wstępna analiza activity (PAXDAY_H.csv)" />
+    <MESSAGE value="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu." />
+    <option name="LAST_COMMIT_MESSAGE" value="Utworzenie wykresu do danych z akcelerometru oraz poprawa kodu z wczytaniem pliku, poprzednia wersja nie działała i nie dało się stworzyć wykresu." />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
